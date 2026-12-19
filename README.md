@@ -1,4 +1,4 @@
-Download Supa FET - 
+Download Supa Strip - 
 Supa Strip is a free channel strip insert for Akai MPC standalone, built by Supa Clean Audio. Add weight, bring out the attack or soften an edge on any track, without chaining five plugins.
 
 Tested on Akai MPC X SE and MPC Key 37 G2.
@@ -8,6 +8,13 @@ Watch the demo
 See the overview on YouTube:
 
 https://youtu.be/cADZSrBrcKc
+
+
+
+Version 1.4.0 update note (for the "Updated" field): Rebuilt on the Akai SDK 1.2. Adds MPC Sample Knob FX support, a transparent Init program, and a clean Sat Drive 0. Presets now refresh the screen and Q-Links. 
+
+Projects saved with 1.2 and 1.3 still load. Free update.
+
 
 
 
